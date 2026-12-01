@@ -23,12 +23,12 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v10.2.0
+      - uses: astral-sh/setup-uv@v10.4.0
         with:
           enable-cache: true
 
       # Pinned by hand: Dependabot can't update the Biome binary (CONTRIBUTING.md).
-      - uses: biomejs/setup-biome@v2.7.1
+      - uses: biomejs/setup-biome@v2.8.0
         with:
           version: "2.5.13"
 
